@@ -7,7 +7,7 @@
 
 ## Overview
 
-The DoctorSearch system uses a **5-agent pipeline** to transform natural language patient queries into conversational answers:
+The DoctorSearch system uses a **5-agent pipel              ine** to transform natural language patient queries into conversational answers:
 
 1. **Planner Agent** - Query classification and language detection
 2. **Intent Analysis Agent** - Knowledge base retrieval and entity extraction
